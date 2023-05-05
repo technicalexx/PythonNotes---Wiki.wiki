@@ -30,6 +30,8 @@ print(type(25 + 2.25)) -> float (same concept as in C++)
 
 print(2 ** 3) -> 2 to the power of 3 -> 8
 
+  * pow(a, b) function can be used as well
+
 ### int division `(a // b)`
 
 print(2 // 3) -> 0
@@ -43,3 +45,14 @@ print(7 % 5) -> 2
 *************************************************************************************************
 ### Math Functions
 *************************************************************************************************
+* round()
+
+print(round(5.1)) -> 5
+print(round(5.8)) -> 6
+
+* abs()
+
+print(abs(-100)) -> 100
+
+* [Useful link for Math Functions in Python](https://www.programiz.com/python-programming/modules/math)
+
