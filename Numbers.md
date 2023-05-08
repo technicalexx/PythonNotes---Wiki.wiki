@@ -67,9 +67,9 @@ int('0b101', 2) -> returns the value of 101 as decimal, which is 5 (take a binar
 
 **
 
-*, /
+*  and  /
 
-+, -
++  and  -
 
 ### Things to learn more about:
 complex data type
