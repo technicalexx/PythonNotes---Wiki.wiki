@@ -8,4 +8,4 @@ Assignment Statement: var = 5 + 2
 
 Augmented Assignment Operator (Operator Shorthand): + - * /
 
-var += 5 -> var = var + 5
+var += 5 <=> var = var + 5
