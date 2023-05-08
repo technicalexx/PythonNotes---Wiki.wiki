@@ -68,7 +68,7 @@ Escape Sequences
 Ex.: 'It\'s \"kind of\" a great tea.\nHope you\'ll enjoy it.'
 
 ****************************************************************************************
-Formatted Strings - f
+Formatted Strings -> f
 ****************************************************************************************
 name = 'John'
 
@@ -175,7 +175,46 @@ Allowed modification of the string:
 
 word = word + '!'
 
+****************************************************************************************
+Built-In Functions
+****************************************************************************************
+len('Hello')  -> length is 5
 
+Ex.:
+
+greet = 'Hellooo'
+
+print(greet[0:len(greet)])
+
+****************************************************************************************
+Built-In Methods
+****************************************************************************************
+sentence = 'it is great'
+
+sentence.upper() -> capitalizes the entire string (IT IS GREAT)
+
+print(sentence.upper())
+
+sentence.capitalize() -> capitalizes only the beginning of the sentence (It is great)
+
+sentence.lower()
+
+sentence.find('is') -> does 'is' exist in this sentence? -> will print 3 -> meaning: it does exist and it starts at index 3
+
+sentence.replace('is', 'is not')
+
+Ex.:
+
+sentence1 = 'it is great'
+
+sentence2 = sentence1.replase('is', 'is not')
+
+print(sentence1)
+
+print(sentence2)
+
+* [Python String Methods](https://www.w3schools.com/python/python_ref_string.asp)
+ 
 
 
 
