@@ -56,3 +56,17 @@ print(abs(-100)) -> 100
 
 * [Useful link for Math Functions in Python](https://www.programiz.com/python-programming/modules/math)
 
+bin(x) -> function that returns binary representation of an integer
+
+int('0b101', 2) -> returns the value of 101 as decimal, which is 5 (take a binary number and convert it into an integer)
+
+*************************************************************************************************
+### Operator Precedence
+*************************************************************************************************
+()
+**
+*, /
++, -
+
+### Things to learn more about:
+complex data type
