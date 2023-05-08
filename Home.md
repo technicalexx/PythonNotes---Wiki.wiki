@@ -9,3 +9,7 @@
 * Python Key Words: https://www.w3schools.com/python/python_ref_keywords.asp
 
 * Python String Methods: https://www.w3schools.com/python/python_ref_string.asp
+
+* Writing Comments in Python: https://realpython.com/python-comments-guide/
+
+
