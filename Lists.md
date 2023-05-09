@@ -76,3 +76,113 @@ new_cart[0] = 'gum'
 print(new_cart)  -> prints: ['gum', 'sunglasses', 'toys', 'grapes'] 
 
 print(shopping_cart)  -> prints: ['laptop', 'sunglasses', 'toys', 'grapes']
+
+*************************************************************************************************************
+Matrix - Multidimensional Lists
+*************************************************************************************************************
+Exemple of 2D array/list:
+matrix =[
+[1, 2, 3],
+[4, 5, 6],
+[7, 8, 9]
+]
+
+Accessing elements:
+
+matrix[0][1]
+
+print(matrix[0][1])  -> will print 2 onto the screen
+
+*************************************************************************************************************
+List Methods
+*************************************************************************************************************
+
+given_list = [1, 2, 3, 4, 5]
+
+* Adding:
+
+given_list.append(10)  # adding 100 to the end of the list
+
+print(given_list)
+
+#after we appended 10 to our list, we can assign our given list to a new list (but not before we do it!):
+
+new_list = given_list
+
+* Inserting:
+
+given_list.insert(index, object)
+
+Ex.: given_list.insert(4, 100)
+
+* Extending a list:
+
+given_list.extend(100, 101)
+
+* Removing: pop(), remove(), clear()
+
+given_list.pop()
+
+or
+
+given_list.pop(index)  -> given_list.pop(0)
+
+given_list.remove(value)
+
+given_list.clear()  -> completely clears the list -> empty list
+
+* index methor:
+
+.index(value, start, stop)
+
+Ex.:
+
+given_list = ['a', 'b', 'c', 'd', 'e']
+
+given_list.index('d')  -> 3 is index of 'd'
+
+print('d' in given_list) -> will print True (in is a keyword)
+
+print('m' in given_list) -> will print False
+
+print('i' in 'hi') -> will print True
+
+* count
+
+given_list = ['a', 'b', 'c', 'd', 'e', 'd']
+
+given_list.count('d') -> will give 2
+
+* Sorting:
+
+given_list.sort()
+
+Notes:
+
+Built-In function: sorted(given_list)
+
+print(sorted(given_list)) -> will print sorted list
+
+print(given_list.sort()) -> will print None
+
+#sorted() doesn't modify the given_list, instead it creates a new copy and sorts it
+
+* Copying:
+
+.copy()
+
+* Reversing:
+
+.reverse()
+
+Ex.: Sorted - Reversed List
+
+given_list = ['a', 'x', 'b', 'c', 'd', 'e', 'd']
+
+given_list.sort()
+
+given_list.reverse()
+
+print(given_list) -> will print ['x', 'e', 'd', 'd', 'c', 'b', 'a']
+
+[Python List/Array Methods](https://www.w3schools.com/python/python_ref_list.asp)
