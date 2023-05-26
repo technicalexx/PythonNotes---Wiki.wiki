@@ -101,7 +101,7 @@ given_list = [1, 2, 3, 4, 5]
 
 * Adding:
 
-given_list.append(10)  # adding 100 to the end of the list
+given_list.append(10)  # adding 10 to the end of the list
 
 print(given_list)
 
@@ -185,4 +185,17 @@ given_list.reverse()
 
 print(given_list) -> will print ['x', 'e', 'd', 'd', 'c', 'b', 'a']
 
+print(len(given_list)) -> will print 7
+
 [Python List/Array Methods](https://www.w3schools.com/python/python_ref_list.asp)
+
+***************************************************************************************
+Common List Patterns
+***************************************************************************************
+given_list = ['a', 'x', 'b', 'c', 'd', 'e', 'd']
+
+given_list.sort()
+
+given_list.reverse()
+
+print(given_list[::-1) -> will print 
