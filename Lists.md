@@ -192,10 +192,56 @@ print(len(given_list)) -> will print 7
 ***************************************************************************************
 Common List Patterns
 ***************************************************************************************
-given_list = ['a', 'x', 'b', 'c', 'd', 'e', 'd']
+given_list = ['a', 'x', 'b', 'c', 'd', 'e', 'b']
 
 given_list.sort()
 
 given_list.reverse()
 
-print(given_list[::-1) -> will print 
+print(given_list[::-1) -> will print ['a', 'b', 'b', 'c', 'd', 'e', 'x']
+
+print(given_list) -> will print ['x', 'e, 'd', 'c', 'b', 'b', 'a']
+
+print(list(range(1, 25))) -> will generate a list consisting of [1, 2, 3...24]
+
+print(list(range(25))) -> creates a list from 0 all the way to 24: [0, 1, 2, ..., 24]
+
+* **.join() method** - Combining Lists into a String
+
+var = ' ' -> "space" b/w the single quotes
+
+new_var = var.join(['My', 'name', 'is', 'Alex']) 
+
+print(new_var) -> will print: My name is Alex -> var that contains the space joins our new_var
+
+Way to simplify it a little:
+
+new_var = ' '.join(['My', 'name', 'is', 'Alex']) 
+
+***************************************************************************************
+List Unpacking
+***************************************************************************************
+Regular List: 
+
+var = [1, 2, 3, 4, 5]
+
+List unpacking: 
+
+a, b, c, d, e = [1, 2, 3, 4, 5]
+
+print(a) -> will print 1
+
+a, b, c, *rest = [1, 2, 3, 4, 5, 6, 7]
+
+print(rest) -> will print [4, 5, 6, 7]
+
+a, b, c, *rest, d = [1, 2, 3, 4, 5, 6, 7]
+
+print(d) -> will print 7 (last item)
+
+print(rest) -> will print [4, 5, 6]
+
+
+
+
+
